@@ -1,0 +1,13 @@
+{
+  "bounty": "u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6",
+  "bounty_url": "https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6",
+  "title": "Shortest Path",
+  "repository": "https://github.com/MDSS3121/makefun-shortest-path-blitz-20261212",
+  "entrypoint": "main.py",
+  "command": "python3 main.py",
+  "input": "/input/<id>.in",
+  "output": "/output/<id>.out",
+  "transcript": "transcript.md",
+  "license": "MIT",
+  "date": "2026-12-12"
+}
