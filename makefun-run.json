@@ -7,7 +7,7 @@
   "command": "python3 main.py",
   "input": "/input/<id>.in",
   "output": "/output/<id>.out",
-  "transcript": "transcript.md",
+  "transcript": "transcript.json",
   "license": "MIT",
   "date": "2026-12-12"
 }
